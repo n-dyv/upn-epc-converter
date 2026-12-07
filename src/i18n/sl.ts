@@ -74,6 +74,8 @@ export const sl: Messages = {
   paymentsCount: (unpaid, total) => `za plačilo: ${unpaid} · najdeno: ${total}`,
   footerWarning: "Pred potrditvijo plačila v bančni aplikaciji vedno preverite prejemnika, znesek in referenco.",
   clearAll: "Počisti vse",
+  tipAsk: "Vam je orodje prišlo prav?",
+  tipLink: "Častite me s kavo",
 
   amountNotSet: "Znesek ni določen",
   amountInvalid: "Neveljaven znesek",

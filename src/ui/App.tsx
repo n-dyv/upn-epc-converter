@@ -6,7 +6,7 @@ import { scanFile, type InputFile } from "../scan/pipeline";
 import type { FileReport, Progress } from "../scan/types";
 import { applyLang, CATALOGS, initialLang, LANGS, storeLang, type Lang } from "../i18n";
 import { ensureExpanded, nextUnpaidAfter } from "./accordion";
-import { AlertIcon, InfoIcon, LockIcon, LogoMark, MoonIcon, SunIcon, TrashIcon, UploadIcon } from "./icons";
+import { AlertIcon, CoffeeIcon, InfoIcon, LockIcon, LogoMark, MoonIcon, SunIcon, TrashIcon, UploadIcon } from "./icons";
 import { applyTheme, readStoredTheme, storeTheme, systemTheme, type Theme } from "./theme";
 import { PaymentCard, type CardState } from "./PaymentCard";
 
@@ -17,6 +17,9 @@ interface FileNotice {
 }
 
 const ACCEPT = ".pdf,application/pdf,image/png,image/jpeg,image/webp";
+
+/** Tip link in the footer. A plain link: no third-party script is loaded. */
+const TIP_URL = "https://revolut.me/nikitadyv";
 
 export function App() {
   const env = useMemo(() => browserEnv(), []);
@@ -305,6 +308,12 @@ export function App() {
           <TrashIcon size={16} /> {m.clearAll}
         </button>
       </footer>
+      <p className="tip">
+        <span>{m.tipAsk}</span>
+        <a href={TIP_URL} target="_blank" rel="noopener noreferrer">
+          <CoffeeIcon size={16} /> {m.tipLink}
+        </a>
+      </p>
     </div>
   );
 }

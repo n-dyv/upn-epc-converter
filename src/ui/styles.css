@@ -356,6 +356,19 @@ kbd {
 .app-foot p svg { color: var(--warn); flex: none; }
 .app-foot button { flex: none; white-space: nowrap; }
 
+/* tip link: small pill under the footer */
+.tip {
+  margin-top: 14px; display: flex; align-items: center; justify-content: center; gap: 6px 8px; flex-wrap: wrap;
+  font-size: 13px; color: var(--muted);
+}
+.tip a {
+  display: inline-flex; align-items: center; gap: 5px; height: 32px; padding: 0 12px;
+  border: 1px solid var(--border-strong); border-radius: 999px; background: var(--surface);
+  color: var(--text-2); font-weight: 600; text-decoration: none;
+}
+.tip a:hover { border-color: var(--accent); color: var(--accent); }
+.tip a:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--ring); }
+
 /* ---------- touch devices: no drag-and-drop or keyboard wording ---------- */
 .when-touch { display: none; }
 @media (hover: none) and (pointer: coarse) {

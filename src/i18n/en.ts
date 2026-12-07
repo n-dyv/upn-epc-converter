@@ -43,6 +43,8 @@ export const en = {
   paymentsCount: (unpaid: number, total: number) => `${unpaid} to pay · ${total} found`,
   footerWarning: "Always check the recipient, amount and reference in your banking app before confirming the payment.",
   clearAll: "Clear all",
+  tipAsk: "Found this useful?",
+  tipLink: "Buy me a coffee",
 
   // card header
   amountNotSet: "Amount not set",
